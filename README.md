@@ -1,2 +1,126 @@
 # farzin-motor-repairindex.html
 تعمیرکار سیار موتور هندا
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="تعمیر موتور سیار فرزین در تهران، تعمیر تخصصی موتورسیکلت در محل">
+<meta name="theme-color" content="#101512">
+<title>تعمیر موتور سیار فرزین | تهران</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#101512;
+color:#fff;
+font-family:tahoma,Arial,sans-serif;
+line-height:2;
+}
+header{
+background:#080c09;
+text-align:center;
+padding:35px 15px;
+border-bottom:3px solid #20c56a;
+}
+h1{color:#20d477;font-size:27px}
+h2{color:#20d477}
+section{
+max-width:850px;
+margin:22px auto;
+padding:24px;
+background:#19231c;
+border-radius:15px;
+}
+.hero{text-align:center}
+.hero p{font-size:17px}
+.btn{
+display:inline-block;
+margin:7px;
+padding:12px 20px;
+border-radius:9px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+.call{background:#159c54}
+.whatsapp{background:#168b45}
+.instagram{background:#bd3988}
+.services{padding-right:22px}
+.services li{margin:8px 0}
+.phone{
+direction:ltr;
+display:inline-block;
+color:#20d477;
+font-size:22px;
+}
+footer{text-align:center;padding:25px;color:#aaa}
+@media(max-width:600px){
+section{margin:15px;padding:18px}
+h1{font-size:23px}
+.btn{display:block}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔧 تعمیر موتور سیار فرزین</h1>
+<p>تعمیر تخصصی موتورسیکلت در محل شما</p>
+<p>سریع، مطمئن و حرفه‌ای</p>
+</header>
+
+<section class="hero">
+<h2>تعمیر موتور در محل شما</h2>
+<p>بدون نیاز به حمل موتور به تعمیرگاه</p>
+<p>عیب‌یابی و تعمیر انواع موتورسیکلت</p>
+
+<a class="btn call" href="tel:09300380466">📞 تماس مستقیم</a>
+<a class="btn whatsapp" href="https://wa.me/989300380466" target="_blank" rel="noopener">💬 واتساپ</a>
+<a class="btn instagram" href="https://www.instagram.com/farzin_motour/" target="_blank" rel="noopener">📸 اینستاگرام</a>
+</section>
+
+<section>
+<h2>خدمات تعمیرات</h2>
+<ul class="services">
+<li>تعمیر موتور و عیب‌یابی تخصصی</li>
+<li>تعمیر سیستم برق و سیم‌کشی</li>
+<li>تعمیر استارت و سیستم شارژ</li>
+<li>سرویس و تنظیم موتور</li>
+<li>تعویض قطعات مصرفی</li>
+<li>تعمیر موتورسیکلت در محل</li>
+<li>تعمیر و سرویس انواع موتورسیکلت</li>
+</ul>
+</section>
+
+<section>
+<h2>محدوده خدمات در تهران</h2>
+<p>
+تجریش، نیاوران، ولنجک، قیطریه،
+زعفرانیه، دربند، شریعتی و شمال تهران.
+</p>
+</section>
+
+<section class="hero">
+<h2>درخواست تعمیرکار</h2>
+<p>فرزین | تعمیر موتور سیار</p>
+<p class="phone">09300380466</p>
+<a class="btn call" href="tel:09300380466">تماس با تعمیرکار</a>
+<a class="btn whatsapp" href="https://wa.me/989300380466" target="_blank" rel="noopener">ارسال درخواست در واتساپ</a>
+</section>
+
+<section class="hero">
+<h2>ما را در اینستاگرام دنبال کنید</h2>
+<p>@farzin_motour</p>
+<a class="btn instagram" href="https://www.instagram.com/farzin_motour/" target="_blank" rel="noopener">ورود به پیج اینستاگرام</a>
+</section>
+
+<footer>
+تعمیر موتور سیار فرزین © 2026
+</footer>
+
+</body>
+</html>
